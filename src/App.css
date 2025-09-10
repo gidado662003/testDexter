@@ -1,0 +1,7 @@
+/* Minimal overrides retained alongside Tailwind */
+#root {
+  text-align: center;
+}
+.stats-bg {
+  z-index: -1;
+}
